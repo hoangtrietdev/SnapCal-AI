@@ -1,0 +1,7 @@
+{
+  "name": "Copy of SnapCal AI",
+  "description": "An intelligent calorie tracker that uses AI to analyze food photos, calculates daily caloric needs, and tracks your progress towards weight goals.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
